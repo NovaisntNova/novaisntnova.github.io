@@ -27,7 +27,14 @@ Reverse 入门题，下载压缩包后得到一个 Windows 控制台程序 `baby
 ## 三、复现步骤
 1. 解压压缩包得到 `baby.exe`，先确认 PE 基本信息：32 位 x86 程序、Windows 控制台子系统，MinGW GCC 编译，未加壳，符号表仍保留。
 2. 提取字符串与导入表：未发现现成的 `flag{}` 字符串，也没有加密相关库；导入函数为 `printf`、`strlen`、`memcpy` 等常规函数，初步判断答案很可能直接写死在代码里，而非通过复杂算法校验。
-3. 用 `objdump -t` 查看符号表，定位主函数 `_main` 的地址；再用 `objdump -d -M intel` 反汇编代码段，导出为文本文件阅读。
+3. 用 `objdump -t` 查看符号表，定位主函数 `_main` 的地址：
+   ```powershell
+   objdump -t baby.exe | findstr /i main
+   ```
+   再用 `objdump -d -M intel` 反汇编代码段，导出为文本文件阅读：
+   ```powershell
+   objdump -d -M intel baby.exe > disasm.txt
+   ```
 4. 在 `main` 中先识别调用 `printf` 打印欢迎语的逻辑；其后是一长串连续的 `mov` 指令，把字节逐个写入栈上的局部缓冲区。
 5. 逐条记录这些 `mov` 指令的栈偏移与立即数，立即数即字符的 ASCII 码；对照 ASCII 表还原成字符，注意缓冲区的写入方向，按正确的偏移顺序拼接得到明文，整理为标准 `flag{}` 格式提交。
 
