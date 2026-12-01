@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 头等舱"
+title: "Bugku5｜头等舱"
 date: 2026-09-16
 categories: [Bugku]
 tags: [Web, writeup, http头]

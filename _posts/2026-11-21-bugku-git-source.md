@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Bugku | source
+title: "Bugku9｜source"
 date: 2026-11-21
 categories: Bugku
 tags: [Web, writeup, 源码泄露, git泄露]

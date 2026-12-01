@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku ｜ 瑞士军刀"
+title: "Bugku12｜瑞士军刀"
 date: 2026-11-22
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku ｜ 瑞士军刀 |
+| **title** | Bugku12｜瑞士军刀 |
 | **date** | 2026-11-22 |
 | **categories** | Bugku |
 | **tags** | PWN \| writeup \| nc \| netcat |

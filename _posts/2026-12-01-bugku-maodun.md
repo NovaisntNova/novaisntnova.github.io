@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 矛盾"
+title: "Bugku26｜矛盾"
 date: 2026-12-01 22:00:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 矛盾 |
+| **title** | Bugku26｜矛盾 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Web \| writeup \| PHP \| 弱类型 |

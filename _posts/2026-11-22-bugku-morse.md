@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | /.-"
+title: "Bugku10｜/.-"
 date: 2026-11-22
 categories: Bugku
 tags:
@@ -11,7 +11,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | /.- |
+| **title** | Bugku10｜/.- |
 | **date** | 2026-11-22 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| 摩尔斯密码 |

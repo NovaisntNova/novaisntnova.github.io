@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 黄道十二宫"
+title: "Bugku23｜黄道十二宫"
 date: 2026-12-01 21:15:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 黄道十二宫 |
+| **title** | Bugku23｜黄道十二宫 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| 替换密码 \| 黄道十二宫 |

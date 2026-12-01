@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku ｜ 聪明的小羊"
+title: "Bugku11｜聪明的小羊"
 date: 2026-11-22
 categories: Bugku
 tags:
@@ -11,7 +11,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku ｜ 聪明的小羊 |
+| **title** | Bugku11｜聪明的小羊 |
 | **date** | 2026-11-22 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| 栅栏密码 |

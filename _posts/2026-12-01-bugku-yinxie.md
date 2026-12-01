@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 隐写"
+title: "Bugku25｜隐写"
 date: 2026-12-01 21:45:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 隐写 |
+| **title** | Bugku25｜隐写 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Misc \| writeup \| 隐写 \| PNG |

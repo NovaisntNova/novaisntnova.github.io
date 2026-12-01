@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 入门逆向"
+title: "Bugku15｜入门逆向"
 date: 2026-11-29 23:15:00 +0800
 categories: Bugku
 tags:
@@ -11,7 +11,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 入门逆向 |
+| **title** | Bugku15｜入门逆向 |
 | **date** | 2026-11-29 |
 | **categories** | Bugku |
 | **tags** | Reverse \| writeup \| 逆向 |

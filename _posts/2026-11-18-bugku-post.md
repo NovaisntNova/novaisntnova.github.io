@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | POST"
+title: "Bugku7｜POST"
 date: 2026-11-18
 categories: [Bugku]
 tags: [Web, writeup, POST传参]

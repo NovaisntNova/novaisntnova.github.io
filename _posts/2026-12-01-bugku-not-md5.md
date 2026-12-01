@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 这不是md5"
+title: "Bugku20｜这不是md5"
 date: 2026-12-01 20:55:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 这不是md5 |
+| **title** | Bugku20｜这不是md5 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| 十六进制 \| Hex编码 |

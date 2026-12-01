@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 滑稽"
+title: "Bugku2｜滑稽"
 date: 2026-09-14
 categories: [Bugku]
 tags: [Web, writeup, 源码注释]

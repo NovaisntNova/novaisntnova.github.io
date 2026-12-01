@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 散乱的密文"
+title: "Bugku18｜散乱的密文"
 date: 2026-12-01 20:30:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 散乱的密文 |
+| **title** | Bugku18｜散乱的密文 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| 置换密码 \| 列换位 |

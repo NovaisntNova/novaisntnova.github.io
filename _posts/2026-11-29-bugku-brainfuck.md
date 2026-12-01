@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | [+-<>]"
+title: "Bugku14｜[+-<>]"
 date: 2026-11-29 22:50:00 +0800
 categories: Bugku
 tags:
@@ -11,7 +11,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | [+-<>] |
+| **title** | Bugku14｜[+-<>] |
 | **date** | 2026-11-29 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| Brainfuck |

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | telnet"
+title: "Bugku28｜telnet"
 date: 2026-12-01 22:20:00 +0800
 categories: Bugku
 tags:
@@ -13,7 +13,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | telnet |
+| **title** | Bugku28｜telnet |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Misc \| writeup \| 流量分析 \| pcap \| telnet |

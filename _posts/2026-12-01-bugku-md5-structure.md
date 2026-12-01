@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 你以为是md5吗"
+title: "Bugku30｜你以为是md5吗"
 date: 2026-12-01 22:47:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | 项目 | 内容 |
 | :--- | :--- |
-| **title** | Bugku | 你以为是md5吗 |
+| **title** | Bugku30｜你以为是md5吗 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| md5 \| 哈希 |

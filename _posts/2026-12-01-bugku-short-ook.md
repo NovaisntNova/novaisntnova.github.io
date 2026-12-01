@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | .!?"
+title: "Bugku19｜.!?"
 date: 2026-12-01 20:50:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | .!? |
+| **title** | Bugku19｜.!? |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| Ook \| Brainfuck |

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Bugku | 这是一张单纯的图片
+title: "Bugku8｜这是一张单纯的图片"
 date: 2026-11-19
 categories: Bugku
 tags: [MISC, writeup, 隐写, exif]

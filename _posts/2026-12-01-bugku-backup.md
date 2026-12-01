@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 备份是个好习惯"
+title: "Bugku27｜备份是个好习惯"
 date: 2026-12-01 22:03:00 +0800
 categories: Bugku
 tags:
@@ -13,7 +13,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 备份是个好习惯 |
+| **title** | Bugku27｜备份是个好习惯 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Web \| writeup \| 备份文件泄露 \| PHP \| 弱类型 |

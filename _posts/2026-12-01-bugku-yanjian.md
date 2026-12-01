@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 眼见非实"
+title: "Bugku29｜眼见非实"
 date: 2026-12-01 22:35:00 +0800
 categories: Bugku
 tags:
@@ -13,7 +13,7 @@ tags:
 
 | 项目 | 内容 |
 | :--- | :--- |
-| **title** | Bugku | 眼见非实 |
+| **title** | Bugku29｜眼见非实 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Misc \| writeup \| 隐写 \| docx \| Office |

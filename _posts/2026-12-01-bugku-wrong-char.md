@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 抄错的字符"
+title: "Bugku24｜抄错的字符"
 date: 2026-12-01 21:25:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 抄错的字符 |
+| **title** | Bugku24｜抄错的字符 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| Base64 \| 形近字符混淆 |

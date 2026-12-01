@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 把猪困在猪圈里"
+title: "Bugku22｜把猪困在猪圈里"
 date: 2026-12-01 21:08:00 +0800
 categories: Bugku
 tags:
@@ -13,7 +13,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 把猪困在猪圈里 |
+| **title** | Bugku22｜把猪困在猪圈里 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Crypto \| writeup \| 猪圈密码 \| Pigpen \| Base64 |

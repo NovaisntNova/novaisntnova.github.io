@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | 富强民主"
+title: "Bugku17｜富强民主"
 date: 2026-12-01 15:50:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | 富强民主 |
+| **title** | Bugku17｜富强民主 |
 | **date** | 2026-12-01 |
 | **categories** | Bugku |
 | **tags** | Misc \| writeup \| 核心价值观编码 \| 编码 |
