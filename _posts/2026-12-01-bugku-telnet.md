@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Bugku | telnet"
-date: 2026-12-01 21:45:00 +0800
+date: 2026-12-01 22:20:00 +0800
 categories: Bugku
 tags:
   - Misc
