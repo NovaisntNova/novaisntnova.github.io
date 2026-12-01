@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Bugku | 抄错的字符"
-date: 2026-12-01 21:20:00 +0800
+date: 2026-12-01 21:25:00 +0800
 categories: Bugku
 tags:
   - Crypto
