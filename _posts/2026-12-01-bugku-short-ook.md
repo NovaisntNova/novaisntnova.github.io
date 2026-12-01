@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Bugku | .!?"
-date: 2026-12-01 21:00:00 +0800
+date: 2026-12-01 20:50:00 +0800
 categories: Bugku
 tags:
   - Crypto
