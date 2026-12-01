@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bugku | Linux 镜像"
+title: "Bugku | Linux"
 date: 2026-11-30 23:00:00 +0800
 categories: Bugku
 tags:
@@ -12,7 +12,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | Bugku | Linux 镜像 |
+| **title** | Bugku | Linux |
 | **date** | 2026-11-30 |
 | **categories** | Bugku |
 | **tags** | Misc \| writeup \| strings \| 磁盘镜像 |
