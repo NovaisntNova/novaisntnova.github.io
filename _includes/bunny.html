@@ -1,21 +1,9 @@
 <svg class="{{ include.class | default: 'bunny' }}" viewBox="0 0 64 64" aria-hidden="true">
-  <!-- 长椭圆圆耳 + 大圆头，耳头同一圈连通外轮廓，头顶平凹带折角 -->
-  <path d="M26 29.5
-           C26.2 20, 26 12, 25 8
-           C24.4 5.6, 20.6 5.6, 20 8
-           C19 12, 19 20, 20 29.5
-           C17.2 32.2, 15 37, 15 44
-           C15 53, 22 60, 32 60
-           C42 60, 49 53, 49 44
-           C49 37, 46.8 32.2, 44 29.5
-           C45 20, 45 12, 44 8
-           C43.4 5.6, 39.6 5.6, 39 8
-           C38 12, 38 20, 38 29.5
-           L26 29.5 Z"
-        fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <!-- 黑豆竖椭圆眼 -->
-  <ellipse cx="25.5" cy="45.5" rx="1.7" ry="2.4" fill="#4A3F38"/>
-  <ellipse cx="38.5" cy="45.5" rx="1.7" ry="2.4" fill="#4A3F38"/>
-  <!-- 居中 X 形小嘴鼻 -->
-  <path d="M29.7 50.9 L34.3 55.1 M34.3 50.9 L29.7 55.1" stroke="#4A3F38" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- 标准几何形：长椭圆耳先画，近圆微扁头盖耳根，竖黑豆眼，居中 X 嘴 -->
+  <ellipse cx="21.5" cy="15.5" rx="5" ry="15" fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8"/>
+  <ellipse cx="42.5" cy="15.5" rx="5" ry="15" fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8"/>
+  <ellipse cx="32" cy="46" rx="18.5" ry="17" fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8"/>
+  <ellipse cx="24.5" cy="46" rx="1.9" ry="2.6" fill="#4A3F38"/>
+  <ellipse cx="39.5" cy="46" rx="1.9" ry="2.6" fill="#4A3F38"/>
+  <path d="M29.6 52.5 L34.4 56.7 M34.4 52.5 L29.6 56.7" stroke="#4A3F38" stroke-width="1.8" stroke-linecap="round"/>
 </svg>
