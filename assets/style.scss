@@ -4,15 +4,15 @@
 @import "minima";
 
 :root {
-  --bg: #F6E36A;
-  --card: #FFFBEA;
-  --line: #EBD98A;
-  --accent: #E8833A;
-  --tag-yellow: #FBE88A;
-  --tag-cream: #F7F1DF;
+  --bg: #FBE97E;
+  --card: #FFFBEF;
+  --line: #F2E2A0;
+  --accent: #EE8F44;
+  --tag-yellow: #FCEC96;
+  --tag-cream: #FAF4E4;
   --text: #4A3F38;
   --muted: #8A7A6E;
-  --green: #9BC56E;
+  --green: #A6CE76;
   --font-hand: "Dancing Script", "Pacifico", "Caveat", "Brush Script MT", "Segoe Script", cursive;
   --font-round: -apple-system, "Yuanti SC", "PingFang SC", "YouYuan", "Microsoft YaHei", "Segoe UI", Georgia, sans-serif;
 }
@@ -142,44 +142,21 @@ a:hover {
   height: 56px;
 }
 
-.bunny--side {
-  top: 228px;
-  right: -14px;
-  width: 52px;
-  height: 52px;
-  opacity: 0.9;
+.card-bunny {
+  position: absolute;
+  top: 14px;
+  width: 38px;
+  height: 38px;
+  opacity: 0.92;
+  pointer-events: none;
 }
 
-.bunny--side2 {
-  top: 384px;
-  right: 10px;
-  width: 46px;
-  height: 46px;
-  opacity: 0.85;
+.post-list li:nth-child(odd) .card-bunny {
+  left: -12px;
 }
 
-.bunny--side3 {
-  top: 540px;
-  right: -10px;
-  width: 50px;
-  height: 50px;
-  opacity: 0.8;
-}
-
-.bunny--side4 {
-  top: 700px;
-  right: 8px;
-  width: 42px;
-  height: 42px;
-  opacity: 0.75;
-}
-
-.bunny--corner {
-  bottom: 18px;
-  right: 18px;
-  width: 44px;
-  height: 44px;
-  opacity: 0.85;
+.post-list li:nth-child(even) .card-bunny {
+  right: -12px;
 }
 
 .grass-decor {

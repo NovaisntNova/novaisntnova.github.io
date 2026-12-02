@@ -6,11 +6,6 @@ layout: default
   <div class="home-intro">
     <p class="home-desc">{{ site.description }}</p>
   </div>
-  {% include bunny.html class="bunny bunny--side" %}
-  {% include bunny.html class="bunny bunny--side2" %}
-  {% include bunny.html class="bunny bunny--side3" %}
-  {% include bunny.html class="bunny bunny--side4" %}
-  {% include bunny.html class="bunny bunny--corner" %}
 
   <div class="filter-bar">
     <button class="filter-btn active" data-type="all" data-value="">全部</button>
@@ -52,6 +47,7 @@ layout: default
       {%- endif -%}
       {%- assign raw_label = post.title | split: "｜" | last -%}
       {%- assign art_label = raw_label | truncate: 10, "" -%}
+      {% include bunny.html class="card-bunny" %}
       {% include card-art.html label=art_label %}
     </li>
     {%- endfor -%}
