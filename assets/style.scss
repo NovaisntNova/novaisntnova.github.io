@@ -86,7 +86,7 @@ a:hover {
 }
 
 .site-footer {
-  padding: 24px 0 40px;
+  padding: 24px 0 72px;
   font-size: 0.82rem;
 }
 
@@ -103,6 +103,7 @@ a:hover {
 
 /* ===== 首页容器 ===== */
 .home {
+  position: relative;
   max-width: 760px;
   margin: 0 auto;
   padding: 32px 20px 64px;
@@ -128,21 +129,79 @@ a:hover {
 
 .bunny {
   position: absolute;
-  top: -6px;
-  right: 8px;
   width: 64px;
   height: 64px;
 }
 
-/* ===== 标签云 ===== */
-.tag-cloud {
+.bunny--hero {
+  top: -6px;
+  right: 8px;
+}
+
+.bunny--side {
+  top: 240px;
+  right: -12px;
+  width: 52px;
+  height: 52px;
+  opacity: 0.9;
+}
+
+.bunny--corner {
+  bottom: 24px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  opacity: 0.85;
+}
+
+.grass-decor {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 56px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.grass-decor svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ===== 大类筛选按钮 ===== */
+.filter-bar {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin: 18px 0 30px;
 }
 
-.tag-cloud .tag,
+.filter-btn {
+  display: inline-block;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--tag-cream);
+  border: 1px solid var(--line);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+
+.filter-btn:hover {
+  background: var(--tag-yellow);
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  color: #FFFBEA;
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
 .post-tags .tag {
   display: inline-block;
   padding: 3px 12px;
@@ -151,10 +210,6 @@ a:hover {
   color: var(--text);
   background: var(--tag-cream);
   border: 1px solid var(--line);
-}
-
-.tag-cloud .tag:nth-child(odd) {
-  background: var(--tag-yellow);
 }
 
 /* ===== 文章卡片列表 ===== */
