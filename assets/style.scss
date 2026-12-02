@@ -13,7 +13,7 @@
   --text: #4A3F38;
   --muted: #8A7A6E;
   --green: #9BC56E;
-  --font-hand: "Pacifico", "Caveat", "Brush Script MT", "Segoe Script", cursive;
+  --font-hand: "Dancing Script", "Pacifico", "Caveat", "Brush Script MT", "Segoe Script", cursive;
   --font-round: -apple-system, "Yuanti SC", "PingFang SC", "YouYuan", "Microsoft YaHei", "Segoe UI", Georgia, sans-serif;
 }
 
@@ -77,7 +77,7 @@ a:hover {
 }
 
 .site-header {
-  padding: 28px 0 6px;
+  padding: 28px 0 2px;
 }
 
 .site-desc {
@@ -112,7 +112,8 @@ a:hover {
 
 .home-intro {
   position: relative;
-  margin-bottom: 28px;
+  margin-top: -10px;
+  margin-bottom: 24px;
 }
 
 .home-title {
@@ -155,6 +156,22 @@ a:hover {
   width: 46px;
   height: 46px;
   opacity: 0.85;
+}
+
+.bunny--side3 {
+  top: 540px;
+  right: -10px;
+  width: 50px;
+  height: 50px;
+  opacity: 0.8;
+}
+
+.bunny--side4 {
+  top: 700px;
+  right: 8px;
+  width: 42px;
+  height: 42px;
+  opacity: 0.75;
 }
 
 .bunny--corner {
@@ -238,16 +255,16 @@ a:hover {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 20px;
-  padding: 24px 120px 24px 28px;
+  padding: 24px 144px 24px 28px;
   box-shadow: 0 4px 14px rgba(180, 140, 40, 0.14);
 }
 
 .card-art {
   position: absolute;
-  right: 26px;
+  right: 22px;
   top: 50%;
   transform: translateY(-50%);
-  width: 84px;
+  width: 104px;
   height: auto;
   opacity: 0.95;
   pointer-events: none;
