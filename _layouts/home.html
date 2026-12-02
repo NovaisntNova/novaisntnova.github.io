@@ -49,7 +49,7 @@ layout: default
       </div>
       {%- endif -%}
       {%- assign raw_label = post.title | split: "｜" | last -%}
-      {%- assign art_label = raw_label | truncate: 8, "" -%}
+      {%- assign art_label = raw_label | truncate: 10, "" -%}
       {% include card-art.html label=art_label %}
     </li>
     {%- endfor -%}
