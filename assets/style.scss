@@ -1,0 +1,203 @@
+---
+---
+
+@import "minima";
+
+:root {
+  --bg: #F6E36A;
+  --card: #FFFBEA;
+  --line: #EBD98A;
+  --accent: #E8833A;
+  --tag-yellow: #FBE88A;
+  --tag-cream: #F7F1DF;
+  --text: #4A3F38;
+  --muted: #8A7A6E;
+  --green: #9BC56E;
+}
+
+/* ===== 基础底色 ===== */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", Georgia, sans-serif;
+  line-height: 1.8;
+}
+
+.site-header,
+.site-footer {
+  background: transparent;
+  border: none;
+}
+
+.site-title,
+.site-title:visited {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.site-footer {
+  color: var(--muted);
+}
+
+a,
+a:visited {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--text);
+}
+
+/* ===== 首页容器 ===== */
+.home {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.home-intro {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.home-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 0 6px;
+}
+
+.home-desc {
+  color: var(--muted);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.bunny {
+  position: absolute;
+  top: -6px;
+  right: 8px;
+  width: 64px;
+  height: 64px;
+}
+
+/* ===== 标签云 ===== */
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 30px;
+}
+
+.tag-cloud .tag,
+.post-tags .tag {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  color: var(--text);
+  background: var(--tag-cream);
+  border: 1px solid var(--line);
+}
+
+.tag-cloud .tag:nth-child(odd) {
+  background: var(--tag-yellow);
+}
+
+/* ===== 文章卡片列表 ===== */
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.post-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 3px 10px rgba(180, 140, 40, 0.12);
+}
+
+.post-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin-bottom: 4px;
+}
+
+.post-list h3 {
+  margin: 0 0 6px;
+}
+
+.post-list h3 a,
+.post-list h3 a:visited {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.post-list h3 a:hover {
+  color: var(--accent);
+}
+
+.post-cats {
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin: 2px 0 8px;
+}
+
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+/* ===== 文章页配套 ===== */
+.post-content h1,
+.post-content h2,
+.post-content h3 {
+  color: var(--accent);
+}
+
+.post-content blockquote {
+  background: var(--tag-cream);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  color: var(--text);
+}
+
+.post-content code {
+  background: var(--tag-cream);
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+
+.post-content pre {
+  background: #FFF6D8;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.post-content table {
+  background: var(--card);
+  border-radius: 10px;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .home {
+    padding: 24px 16px 48px;
+  }
+  .home-title {
+    font-size: 1.7rem;
+  }
+  .bunny {
+    width: 48px;
+    height: 48px;
+  }
+}
