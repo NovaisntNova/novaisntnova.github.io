@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "CTFhub4｜源码备份 bak"
+title: "CTFhub4｜bak文件"
 date: 2026-12-02 15:15:00 +0800
 categories: CTFhub
 tags:
@@ -13,7 +13,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | CTFhub4｜源码备份 bak |
+| **title** | CTFhub4｜bak文件 |
 | **date** | 2026-12-02 |
 | **categories** | CTFhub |
 | **tags** | Web \| writeup \| 信息泄露 \| 备份文件下载 \| 源码备份 |

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "CTFhub3｜备份文件下载"
+title: "CTFhub3｜网站源码"
 date: 2026-12-02 14:55:00 +0800
 categories: CTFhub
 tags:
@@ -13,7 +13,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | CTFhub3｜备份文件下载 |
+| **title** | CTFhub3｜网站源码 |
 | **date** | 2026-12-02 |
 | **categories** | CTFhub |
 | **tags** | Web \| writeup \| 信息泄露 \| 备份文件下载 \| 网站源码 |
