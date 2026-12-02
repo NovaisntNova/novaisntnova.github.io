@@ -1,15 +1,21 @@
 <svg class="{{ include.class | default: 'bunny' }}" viewBox="0 0 64 64" aria-hidden="true">
-  <!-- 左耳：下端开口，线条向下汇入脸轮廓，无耳根接缝线 -->
-  <path d="M19.6 31 C18.6 22, 19.2 11, 23.5 6.5 C27.8 11, 28.4 22, 27.4 31"
-        fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- 右耳：对称 -->
-  <path d="M44.4 31 C45.4 22, 44.8 11, 40.5 6.5 C36.2 11, 35.6 22, 36.6 31"
-        fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- 圆润脸部：后画，白底盖住耳根，外轮廓与耳朵自然相接 -->
-  <ellipse cx="32" cy="42" rx="16" ry="15" fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8"/>
+  <!-- 耳与头为同一圈连通外轮廓，耳根处无横向连接线 -->
+  <path d="M25.5 31
+           C25.5 22, 25.5 13, 24 8
+           C23.5 6.5, 21 6.5, 20.5 8
+           C19 13, 19 22, 19.5 31
+           C17 34, 16 38, 16 43
+           C16 51, 23 57, 32 57
+           C41 57, 48 51, 48 43
+           C48 38, 47 34, 44.5 31
+           C45 22, 45 13, 44 8
+           C43.5 6.5, 41 6.5, 40 8
+           C38.5 13, 38.5 22, 38.5 31
+           C36 29.5, 28 29.5, 25.5 31 Z"
+        fill="#FFFFFF" stroke="#4A3F38" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
   <!-- 黑圆眼 -->
-  <circle cx="26.5" cy="40" r="1.8" fill="#4A3F38"/>
-  <circle cx="37.5" cy="40" r="1.8" fill="#4A3F38"/>
+  <circle cx="26.5" cy="41" r="1.8" fill="#4A3F38"/>
+  <circle cx="37.5" cy="41" r="1.8" fill="#4A3F38"/>
   <!-- 米菲 X 形小嘴鼻 -->
-  <path d="M29.9 45.4 L34.1 48.6 M34.1 45.4 L29.9 48.6" stroke="#4A3F38" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M29.9 46.4 L34.1 49.6 M34.1 46.4 L29.9 49.6" stroke="#4A3F38" stroke-width="1.7" stroke-linecap="round"/>
 </svg>
