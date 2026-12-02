@@ -49,6 +49,39 @@ a:hover {
   color: var(--text);
 }
 
+/* ===== 骨架容器 ===== */
+.wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  padding: 28px 0 6px;
+}
+
+.site-desc {
+  color: var(--muted);
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+}
+
+.site-footer {
+  padding: 24px 0 40px;
+  font-size: 0.82rem;
+}
+
+/* ===== 文章页头部 ===== */
+.post-header {
+  margin-bottom: 22px;
+}
+
+.post-title {
+  color: var(--accent);
+  font-size: 1.7rem;
+  margin: 0 0 6px;
+}
+
 /* ===== 首页容器 ===== */
 .home {
   max-width: 720px;
