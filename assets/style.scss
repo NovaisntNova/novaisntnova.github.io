@@ -13,14 +13,15 @@
   --text: #4A3F38;
   --muted: #8A7A6E;
   --green: #9BC56E;
-  --font-hand: "Caveat", "Brush Script MT", "Segoe Script", cursive;
+  --font-hand: "Pacifico", "Caveat", "Brush Script MT", "Segoe Script", cursive;
+  --font-round: -apple-system, "Yuanti SC", "PingFang SC", "YouYuan", "Microsoft YaHei", "Segoe UI", Georgia, sans-serif;
 }
 
 /* ===== 基础底色 ===== */
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", Georgia, sans-serif;
+  font-family: var(--font-round);
   line-height: 1.8;
 }
 
@@ -34,8 +35,8 @@ body {
 .site-title:visited {
   color: var(--accent);
   font-family: var(--font-hand);
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-size: 2.6rem;
+  font-weight: 400;
   letter-spacing: 0.02em;
   text-decoration: none;
   position: relative;
@@ -223,11 +224,23 @@ a:hover {
 }
 
 .post-list li {
+  position: relative;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 20px;
-  padding: 24px 28px;
+  padding: 24px 120px 24px 28px;
   box-shadow: 0 4px 14px rgba(180, 140, 40, 0.14);
+}
+
+.card-art {
+  position: absolute;
+  right: 26px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 84px;
+  height: auto;
+  opacity: 0.95;
+  pointer-events: none;
 }
 
 .post-meta {
@@ -244,12 +257,12 @@ a:hover {
 
 .post-list h3 a,
 .post-list h3 a:visited {
-  color: var(--text);
+  color: var(--accent);
   font-weight: 600;
 }
 
 .post-list h3 a:hover {
-  color: var(--accent);
+  color: var(--text);
 }
 
 .post-cats {
@@ -309,6 +322,9 @@ a:hover {
   }
   .post-list li {
     padding: 20px 20px;
+  }
+  .card-art {
+    display: none;
   }
   .bunny {
     width: 48px;
