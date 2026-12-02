@@ -135,21 +135,29 @@ a:hover {
 }
 
 .bunny--hero {
-  top: -6px;
-  right: 8px;
+  top: -4px;
+  left: 2px;
 }
 
 .bunny--side {
-  top: 240px;
-  right: -12px;
+  top: 228px;
+  right: -14px;
   width: 52px;
   height: 52px;
   opacity: 0.9;
 }
 
+.bunny--side2 {
+  top: 384px;
+  right: 10px;
+  width: 46px;
+  height: 46px;
+  opacity: 0.85;
+}
+
 .bunny--corner {
-  bottom: 24px;
-  right: 24px;
+  bottom: 18px;
+  right: 18px;
   width: 44px;
   height: 44px;
   opacity: 0.85;

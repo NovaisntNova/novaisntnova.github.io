@@ -7,6 +7,7 @@ layout: default
     <p class="home-desc">{{ site.description }}</p>
   </div>
   {% include bunny.html class="bunny bunny--side" %}
+  {% include bunny.html class="bunny bunny--side2" %}
   {% include bunny.html class="bunny bunny--corner" %}
 
   <div class="filter-bar">
@@ -47,7 +48,9 @@ layout: default
         {%- endfor -%}
       </div>
       {%- endif -%}
-      {% include card-art.html %}
+      {%- assign raw_label = post.title | split: "｜" | last -%}
+      {%- assign art_label = raw_label | truncate: 8, "" -%}
+      {% include card-art.html label=art_label %}
     </li>
     {%- endfor -%}
   </ul>
