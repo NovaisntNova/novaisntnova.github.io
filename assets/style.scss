@@ -4,7 +4,7 @@
 @import "minima";
 
 :root {
-  --bg: #FBE97E;
+  --bg: #FFE547;
   --card: #FFFBEF;
   --line: #F2E2A0;
   --accent: #EE8F44;
@@ -21,10 +21,10 @@
 body {
   background-color: var(--bg);
   background-image:
-    radial-gradient(#EE8F4455 3px, transparent 4px),
-    radial-gradient(#8CC46355 3px, transparent 4px),
-    radial-gradient(#F2A9B855 3px, transparent 4px),
-    radial-gradient(#FFFBEF66 3px, transparent 4px);
+    radial-gradient(#FF5FA2 3px, transparent 4px),
+    radial-gradient(#5BE86A 3px, transparent 4px),
+    radial-gradient(#FF8A3D 3px, transparent 4px),
+    radial-gradient(#4FD8E8 3px, transparent 4px);
   background-size: 110px 110px;
   background-position: 0 0, 55px 55px, 28px 82px, 82px 28px;
   color: var(--text);
