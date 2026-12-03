@@ -155,24 +155,21 @@ a:hover {
   z-index: -1;
 }
 
-.bg-bunny {
-  opacity: 0.22;
-}
-
+.bg-bunny,
 .bg-ghost {
-  opacity: 0.26;
+  opacity: 1;
 }
 
-.bg-bunny--1 { top: 16%; left: 4%;  width: 40px; height: 40px; transform: rotate(8deg); }
-.bg-bunny--2 { top: 34%; right: 4%;  width: 38px; height: 38px; transform: rotate(-6deg); }
-.bg-bunny--3 { top: 58%; left: 5%;  width: 36px; height: 36px; transform: rotate(10deg); }
-.bg-bunny--4 { top: 76%; right: 5%;  width: 40px; height: 40px; transform: rotate(-8deg); }
-.bg-bunny--5 { top: 46%; left: 8%;  width: 34px; height: 34px; transform: rotate(6deg); }
+.bg-bunny--1 { top: 15%; left: 3%;  width: 58px; height: 58px; transform: rotate(8deg); }
+.bg-bunny--2 { top: 33%; right: 3%;  width: 54px; height: 54px; transform: rotate(-6deg); }
+.bg-bunny--3 { top: 58%; left: 4%;  width: 50px; height: 50px; transform: rotate(10deg); }
+.bg-bunny--4 { top: 75%; right: 4%;  width: 58px; height: 58px; transform: rotate(-8deg); }
+.bg-bunny--5 { top: 46%; left: 7%;  width: 46px; height: 46px; transform: rotate(6deg); }
 
-.bg-ghost--1 { top: 26%; right: 7%;  width: 38px; height: 38px; transform: rotate(-6deg); }
-.bg-ghost--2 { top: 64%; right: 6%;  width: 34px; height: 34px; transform: rotate(8deg); }
-.bg-ghost--3 { top: 44%; left: 6%;  width: 36px; height: 36px; transform: rotate(6deg); }
-.bg-ghost--4 { top: 84%; left: 7%;  width: 34px; height: 34px; transform: rotate(-8deg); }
+.bg-ghost--1 { top: 25%; right: 6%;  width: 54px; height: 54px; transform: rotate(-6deg); }
+.bg-ghost--2 { top: 64%; right: 5%;  width: 46px; height: 46px; transform: rotate(8deg); }
+.bg-ghost--3 { top: 44%; left: 5%;  width: 50px; height: 50px; transform: rotate(6deg); }
+.bg-ghost--4 { top: 84%; left: 6%;  width: 46px; height: 46px; transform: rotate(-8deg); }
 
 .card-bunny {
   position: absolute;
