@@ -4,15 +4,18 @@
 @import "minima";
 
 :root {
-  --bg: #F6EC96;
-  --card: #FFFBEF;
-  --line: #F2E2A0;
-  --accent: #EE8F44;
-  --tag-yellow: #FCEC96;
-  --tag-cream: #FAF4E4;
-  --text: #4A3F38;
-  --muted: #8A7A6E;
-  --green: #A6CE76;
+  --bg: #0E0E12;
+  --card: rgba(28, 23, 15, 0.72);
+  --line: rgba(232, 195, 106, 0.42);
+  --accent: #F0CE7E;
+  --gold: #E8C36A;
+  --gold-bright: #F7E3A6;
+  --gold-deep: #C99A3F;
+  --tag-yellow: rgba(232, 195, 106, 0.22);
+  --tag-cream: rgba(232, 195, 106, 0.10);
+  --text: #EDE3C4;
+  --muted: #B9A87E;
+  --green: #C99A3F;
   --font-hand: "Dancing Script", "Pacifico", "Caveat", "Brush Script MT", "Segoe Script", cursive;
   --font-round: -apple-system, "Yuanti SC", "PingFang SC", "YouYuan", "Microsoft YaHei", "Segoe UI", Georgia, sans-serif;
 }
@@ -37,7 +40,7 @@ body {
 
 .site-title,
 .site-title:visited {
-  color: var(--accent);
+  color: var(--gold-bright);
   font-family: var(--font-hand);
   font-size: 2.6rem;
   font-weight: 400;
@@ -46,6 +49,7 @@ body {
   position: relative;
   display: inline-block;
   line-height: 1.2;
+  text-shadow: 0 0 14px rgba(232, 195, 106, 0.45);
 }
 
 .site-title::after {
@@ -56,8 +60,8 @@ body {
   bottom: 2px;
   height: 3px;
   border-radius: 3px;
-  background: var(--accent);
-  opacity: 0.35;
+  background: var(--gold);
+  opacity: 0.5;
 }
 
 .site-footer {
@@ -70,7 +74,7 @@ a:visited {
 }
 
 a:hover {
-  color: var(--text);
+  color: var(--gold-bright);
 }
 
 /* ===== 骨架容器 ===== */
@@ -101,7 +105,8 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 20px;
   padding: 28px 28px 32px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.45), 0 0 18px rgba(232, 195, 106, 0.12);
+  backdrop-filter: blur(6px);
 }
 
 /* ===== 文章页头部 ===== */
@@ -110,9 +115,10 @@ a:hover {
 }
 
 .post-title {
-  color: var(--accent);
+  color: var(--gold-bright);
   font-size: 1.7rem;
   margin: 0 0 6px;
+  text-shadow: 0 0 12px rgba(232, 195, 106, 0.3);
 }
 
 /* ===== 首页容器 ===== */
@@ -137,8 +143,9 @@ a:hover {
 .home-title {
   font-size: 2.2rem;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--gold-bright);
   margin: 0 0 6px;
+  text-shadow: 0 0 12px rgba(232, 195, 106, 0.3);
 }
 
 .home-desc {
@@ -170,7 +177,8 @@ a:hover {
 
 .bg-bunny,
 .bg-ghost {
-  opacity: 1;
+  opacity: 0.82;
+  filter: drop-shadow(0 0 7px rgba(232, 195, 106, 0.45));
 }
 
 .bg-bunny--1 { top: 15%; left: 3%;  width: 58px; height: 58px; transform: rotate(8deg); }
@@ -231,22 +239,24 @@ a:hover {
   border-radius: 999px;
   font-size: 0.86rem;
   font-family: inherit;
-  color: var(--text);
+  color: var(--gold);
   background: var(--tag-cream);
   border: 1px solid var(--line);
   cursor: pointer;
-  transition: background 0.15s, color 0.15s, transform 0.15s;
+  transition: background 0.15s, color 0.15s, transform 0.15s, box-shadow 0.15s;
 }
 
 .filter-btn:hover {
   background: var(--tag-yellow);
+  box-shadow: 0 0 10px rgba(232, 195, 106, 0.25);
 }
 
 .filter-btn.active {
-  background: var(--accent);
-  color: #FFFBEA;
-  border-color: var(--accent);
+  background: var(--gold);
+  color: #241C0E;
+  border-color: var(--gold);
   font-weight: 600;
+  box-shadow: 0 0 14px rgba(232, 195, 106, 0.4);
 }
 
 .post-tags .tag {
@@ -254,7 +264,7 @@ a:hover {
   padding: 3px 12px;
   border-radius: 999px;
   font-size: 0.82rem;
-  color: var(--text);
+  color: var(--gold);
   background: var(--tag-cream);
   border: 1px solid var(--line);
 }
@@ -276,7 +286,8 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 20px;
   padding: 24px 144px 24px 28px;
-  box-shadow: 0 4px 14px rgba(180, 140, 40, 0.14);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 16px rgba(232, 195, 106, 0.1);
+  backdrop-filter: blur(6px);
 }
 
 .card-art {
@@ -309,7 +320,7 @@ a:hover {
 }
 
 .post-list h3 a:hover {
-  color: var(--text);
+  color: var(--gold-bright);
 }
 
 .post-cats {
@@ -329,31 +340,47 @@ a:hover {
 .post-content h1,
 .post-content h2,
 .post-content h3 {
-  color: var(--accent);
+  color: var(--gold-bright);
 }
 
 .post-content blockquote {
   background: var(--tag-cream);
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--gold);
   border-radius: 0 10px 10px 0;
   color: var(--text);
 }
 
 .post-content code {
-  background: var(--tag-cream);
+  background: rgba(232, 195, 106, 0.14);
+  border: 1px solid rgba(232, 195, 106, 0.25);
   border-radius: 4px;
   padding: 1px 4px;
+  color: var(--gold-bright);
 }
 
 .post-content pre {
-  background: #FFF6D8;
+  background: rgba(12, 10, 7, 0.6);
   border: 1px solid var(--line);
   border-radius: 10px;
 }
 
+.post-content pre code {
+  background: transparent;
+  border: none;
+  color: var(--gold-bright);
+}
+
 .post-content table {
-  background: var(--card);
+  background: rgba(12, 10, 7, 0.35);
+  border: 1px solid var(--line);
   border-radius: 10px;
+  overflow: hidden;
+}
+
+.post-content th,
+.post-content td {
+  border-color: var(--line);
+  color: var(--text);
 }
 
 /* ===== 响应式 ===== */
