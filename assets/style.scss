@@ -19,15 +19,11 @@
 
 /* ===== 基础底色 ===== */
 body {
-  background-color: #FFFDF6;
-  background-image:
-    radial-gradient(circle, rgba(255,255,255,.95) 0%, rgba(255,255,255,.72) 24%, transparent 42%),
-    radial-gradient(circle, rgba(255,255,255,.95) 0%, rgba(255,255,255,.72) 24%, transparent 42%),
-    radial-gradient(circle, rgba(241,230,154,.9) 0%, rgba(241,230,154,.62) 24%, transparent 42%),
-    radial-gradient(circle, rgba(241,230,154,.9) 0%, rgba(241,230,154,.62) 24%, transparent 42%),
-    linear-gradient(to bottom, var(--bg) 0%, #FFFDF6 100%);
-  background-size: 160px 160px, 160px 160px, 160px 160px, 160px 160px, cover;
-  background-position: 0 0, 80px 80px, 0 0, 80px 80px, 0 0;
+  background-color: #0E0E12;
+  background-image: url("/assets/images/star-bg.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
   color: var(--text);
   font-family: var(--font-round);
   line-height: 1.8;
@@ -65,7 +61,7 @@ body {
 }
 
 .site-footer {
-  color: var(--muted);
+  color: #C9BFA4;
 }
 
 a,
@@ -97,6 +93,15 @@ a:hover {
 .site-footer {
   padding: 24px 0 72px;
   font-size: 0.82rem;
+}
+
+/* ===== 文章页卡片容器 ===== */
+.post {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 28px 28px 32px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
 }
 
 /* ===== 文章页头部 ===== */
@@ -137,7 +142,7 @@ a:hover {
 }
 
 .home-desc {
-  color: var(--muted);
+  color: #EDE3C4;
   font-size: 1rem;
   margin: 0;
 }
