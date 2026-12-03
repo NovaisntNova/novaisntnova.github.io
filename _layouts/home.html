@@ -2,9 +2,11 @@
 layout: default
 ---
 <div class="home">
-  {% include bunny.html class="bunny bunny--hero" %}
-  <div class="home-intro">
-    <p class="home-desc">{{ site.description }}</p>
+  <div class="hero">
+    {% include bunny.html class="bunny bunny--hero" %}
+    <div class="home-intro">
+      <p class="home-desc">{{ site.description }}</p>
+    </div>
   </div>
 
   <div class="filter-bar">
@@ -71,6 +73,13 @@ layout: default
     </div>
     {%- endif -%}
   {%- endif -%}
+
+  <!-- 背景错落装饰兔 -->
+  {% include bunny.html class="bg-bunny bg-bunny--1" %}
+  {% include bunny.html class="bg-bunny bg-bunny--2" %}
+  {% include bunny.html class="bg-bunny bg-bunny--3" %}
+  {% include bunny.html class="bg-bunny bg-bunny--4" %}
+  {% include bunny.html class="bg-bunny bg-bunny--5" %}
 </div>
 
 <script>
