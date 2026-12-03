@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "CTFhub7｜Git泄露 Log"
+title: "CTFhub7｜Log"
 date: 2026-12-03 14:15:00 +0800
 categories: CTFhub
 tags:
@@ -13,7 +13,7 @@ tags:
 
 | layout | post |
 | :--- | :--- |
-| **title** | CTFhub7｜Git泄露 Log |
+| **title** | CTFhub7｜Log |
 | **date** | 2026-12-03 |
 | **categories** | CTFhub |
 | **tags** | Web \| writeup \| 信息泄露 \| Git泄露 \| 提交历史 |
